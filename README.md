@@ -89,7 +89,7 @@ See the [French guide](docs/README_FR.md) and [test plan](docs/TEST_PLAN.md).
 
 ## Release candidate validation
 
-The Windows portable foobar2000 test has now passed: two playlists containing 25 and 20 tracks were created in the right order with a 4,165-track library and **without a listening-history import**. French/English switching and settings persistence passed after restarting foobar2000. These are tester-reported integration results, not CI tests; see [real-world validation notes](docs/VALIDATION_FR.md).
+With a **4,165-track library** in portable foobar2000, the release candidate created **25- and 20-track playlists**, both in the order shown in the panel preview ([validation notes](docs/VALIDATION_FR.md)).
 
 The 0.9.0-beta.1 application additionally separates **failed** MusicBrainz batches from **skipped** batches caused by its 503 safeguard, removes a misleading Foobar-queries-per-selected-track ratio, and fixes the one-track playlist message. It does not change recommendation scoring.
 
