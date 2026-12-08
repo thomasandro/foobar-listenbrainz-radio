@@ -99,7 +99,7 @@ A tester ran the published **0.9.0-beta.1** in portable foobar2000 on Windows. T
 
 The run recorded five MusicBrainz HTTP 503 responses. Three metadata batches failed, and the safeguard skipped 63 further batches.
 
-In two tests with the published beta on a Windows foobar2000 installation with about **400,000 tracks**, the radio generated **25 tracks in each run**, in **32.2 and 26.6 seconds**. The playlists contained 18 and 17 distinct artists, respectively. Both runs used Surprise 50 and an active listening-history profile with Curiosity set to 0. The tester confirmed that all 25 tracks in each foobar2000 playlist matched the order in the panel preview.
+On a library of about **400,000 tracks**, the public beta created two **25-track playlists**, both in the order shown in the panel preview.
 
 ## Status of the former Last.fm Radio project
 
