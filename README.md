@@ -81,7 +81,7 @@ During a single radio search, MusicBrainz receives at most **two retries in tota
 
 - A fresh installation on a second Windows computer or different WebView2 version (one portable installation has been validated manually).
 - Full-profile persistence across a native WebView2 restart with very large archives (Chromium tests run in an isolated simulated environment).
-- Performance against a real 400,000-track library and prolonged API outages.
+- Performance across different large libraries and artist seeds, and behavior during prolonged API outages.
 - Some rare diagnostics may still fall back to French; MusicBrainz homonyms can require manual MBID selection.
 - **License:** the original ListenBrainz Radio code is released under the [MIT License](LICENSE), Copyright (c) 2026 Thomas Andro. Embedded JSZip and pako retain their own required copyright and license notices in [third-party notices](docs/THIRD_PARTY_LICENSES.md). This package is a public beta. Please report issues with foobar2000 version, foo_webview2 version and a sanitized diagnostic summary.
 
@@ -98,6 +98,8 @@ The 0.9.0-beta.1 application additionally separates **failed** MusicBrainz batch
 A tester ran the published **0.9.0-beta.1** in portable foobar2000 on Windows. The library index held about **43,400 media entries** when checked after the test. With Surprise at 50 and the personal listening profile disabled, the radio generated **17 tracks from six artists in 47.1 seconds**. The tester confirmed that all 17 tracks appeared in the foobar2000 playlist in the same order as in the panel preview.
 
 The run recorded five MusicBrainz HTTP 503 responses. Three metadata batches failed, and the safeguard skipped 63 further batches.
+
+In two tests with the published beta on a Windows foobar2000 installation with about **400,000 tracks**, the radio generated **25 tracks in each run**, in **32.2 and 26.6 seconds**. The playlists contained 18 and 17 distinct artists, respectively. Both runs used Surprise 50 and an active listening-history profile with Curiosity set to 0. The tester confirmed that all 25 tracks in each foobar2000 playlist matched the order in the panel preview.
 
 ## Status of the former Last.fm Radio project
 
