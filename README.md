@@ -93,6 +93,12 @@ The Windows portable foobar2000 test has now passed: two playlists containing 25
 
 The 0.9.0-beta.1 application additionally separates **failed** MusicBrainz batches from **skipped** batches caused by its 503 safeguard, removes a misleading Foobar-queries-per-selected-track ratio, and fixes the one-track playlist message. It does not change recommendation scoring.
 
+## Public beta validation
+
+A tester ran the published **0.9.0-beta.1** in portable foobar2000 on Windows. The library index held about **43,400 media entries** when checked after the test. With Surprise at 50 and the personal listening profile disabled, the radio generated **17 tracks from six artists in 47.1 seconds**. The tester confirmed that all 17 tracks appeared in the foobar2000 playlist in the same order as in the panel preview.
+
+The run recorded five MusicBrainz HTTP 503 responses. Three metadata batches failed, and the safeguard skipped 63 further batches.
+
 ## Status of the former Last.fm Radio project
 
 Last.fm Radio (`thomasandro/foobar-lastfm-radio`) is discontinued. ListenBrainz Radio is its **independent successor**, based on ListenBrainz and MusicBrainz rather than the Last.fm API. It does not import Last.fm Radio settings; the two apps have different providers and configurations. Importing a ListenBrainz listening-history export is optional.
