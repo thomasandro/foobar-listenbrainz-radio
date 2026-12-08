@@ -1,0 +1,14 @@
+{
+  "name": "listenbrainz-radio",
+  "version": "0.9.0-beta.1",
+  "private": true,
+  "description": "Offline regression tests and distribution preparation for ListenBrainz Radio (app version 0.9.0-beta.1)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/unit.test.mjs",
+    "test:ui": "python -m unittest discover -s tests -p ui_test.py -v",
+    "verify": "node tools/verify.mjs",
+    "test:all": "npm test && npm run test:ui && npm run verify",
+    "package": "npm run verify && python tools/package.py"
+  }
+}
