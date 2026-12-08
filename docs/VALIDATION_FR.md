@@ -8,6 +8,14 @@
 - Français et anglais : bascule fonctionnelle, réglages mémorisés après fermeture/réouverture de Foobar (confirmation manuelle).
 - Les taux d'erreurs HTTP 503 MusicBrainz restent parfois élevés, mais les appels superflus sont limités par la protection et les métadonnées ListenBrainz peuvent servir de repli.
 
+## Bêta publique sur environ 43 400 pistes
+
+L’essai a été mené avec la version publiée **0.9.0-beta.1** dans foobar2000 portable sous Windows. L’index comptait environ **43 400 entrées** au relevé effectué après l’essai. Le profil d’écoute était désactivé et **Surprise était réglée à 50/100**.
+
+La recherche a généré **17 titres de six artistes en 47,1 s**. Le testeur a vérifié que la playlist reprenait l’ordre affiché dans le panneau.
+
+MusicBrainz a renvoyé cinq réponses HTTP 503. Trois lots de métadonnées ont échoué et la protection a évité 63 autres lots.
+
 ## Bêta publique sur environ 400 000 pistes
 
 Deux essais ont été menés avec la version publiée **0.9.0-beta.1** sur le foobar2000 installé sous Windows. Le profil d’écoute était actif, avec **Surprise à 50/100** et **Curiosité à 0/100** dans les deux cas.
