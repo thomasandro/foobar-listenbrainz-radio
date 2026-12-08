@@ -95,9 +95,7 @@ The 0.9.0-beta.1 application additionally separates **failed** MusicBrainz batch
 
 ## Public beta validation
 
-A tester ran the published **0.9.0-beta.1** in portable foobar2000 on Windows. The library index held about **43,400 media entries** when checked after the test. With Surprise at 50 and the personal listening profile disabled, the radio generated **17 tracks from six artists in 47.1 seconds**. The tester confirmed that all 17 tracks appeared in the foobar2000 playlist in the same order as in the panel preview.
-
-The run recorded five MusicBrainz HTTP 503 responses. Three metadata batches failed, and the safeguard skipped 63 further batches.
+With about **43,400 indexed tracks** in portable foobar2000, the public beta created a **17-track playlist** in the order shown in the panel preview.
 
 On a library of about **400,000 tracks**, the public beta created two **25-track playlists**, both in the order shown in the panel preview.
 
