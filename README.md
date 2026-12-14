@@ -23,7 +23,10 @@ ListenBrainz Radio original code: [MIT License](LICENSE), Copyright (c) 2026 Tho
 ## Installation
 
 1. Install foobar2000 and a compatible foo_webview2 component; restart foobar2000.
-2. In your foo_webview2 panel, configure the local HTML file `index.html` included in the archive. For example, copy it into `%APPDATA%\foobar2000-v2\webview\lbrainz-radio\index.html`, then configure or reload the panel. This path is an **example**, not a universal installation location.
+2. Extract the installation ZIP and locate `ListenBrainzRadio\index.html`. In foobar2000, add a **WebView2** panel to your layout if you have not already done so.
+   - Right-click inside that panel and open **Preferences** for that WebView2 instance. Depending on the component version, **Preferences** may be in the **WebView** or **WebView2** submenu.
+   - In **Template file path**, select the extracted `index.html` or enter its full path. The path must end in `\index.html`.
+   - Click **Apply** or **OK**. The panel should show the **ListenBrainz Radio** heading. If it still shows a seekbar, check **Template file path** for that panel again.
 3. Select a song in foobar2000 and click **Foobar selection**. The selected artist should appear automatically. Alternatively, enter an artist manually.
 4. Click **Search**. When recommendations are ready, click **Create playlist**. No music files are modified.
 5. Optionally select **English** or **Français** at the top. Your language choice is saved locally.
